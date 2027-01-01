@@ -1,2 +1,31 @@
 # gov-pm-ai-skills
-Open AI skills &amp; client-side safety checker for public-sector PM on free-tier Copilot, ChatGPT, and Gemini.
+
+無料版の Copilot / ChatGPT / Gemini で、行政のプロジェクト管理（PM）を小さな作業に分け、人が確かめながらAIに任せられます。  
+Delegate small public-sector project management tasks to free Copilot, ChatGPT or Gemini and verify each result.
+
+> [!IMPORTANT]
+> **個別相談・個別カスタム・1対1サポートは行いません。質問・要望・自組織アレンジ・バグ報告はすべて公開の Issue / PR へお寄せください（それが次の現場を助けます）。**  
+> We do not offer private consultations, custom work or one-on-one support. Share questions, requests, local adaptations and bugs in public issues or pull requests so other teams can learn from them.
+
+## SKILL とは / What is a SKILL?
+
+SKILL は、AIに特定の仕事を上手に進めてもらう作業マニュアルです。例えば、会議メモから決定事項と未決事項を分け、原文と照合する手順を示します。
+
+A SKILL is a step-by-step manual for helping AI do a specific job. For example, it can show how to separate decisions from open questions in meeting notes and check both against the source.
+
+**重要インフラ・行政の現場で、安全に検証しながら任せるための型をつくる。**  
+We develop repeatable ways to delegate work safely and verify results in critical infrastructure and public administration.
+
+ここが唯一の正本です。予算や専門人材が限られた自治体でも使えるよう、運営側が汎用15本を整備し、現場固有の35本超を Issue / PR で共創することを目指します。国内外で使えるよう日英併記で育てます。
+
+This repository is the single source of truth. Our goal is 15 core SKILLs from maintainers and over 35 specialized SKILLs co-created through issues and PRs, in Japanese and English, for teams worldwide with limited budgets or staff.
+
+## 試す / Try it
+
+1. 組織の利用規程を確認し、公開可能な架空のメモを用意します。 / Check local policy and prepare fictional notes suitable for publication.
+2. [app/index.html](app/index.html) を保存し、ブラウザで開きます。入力は送信されません。検出漏れがあるため必ず目視確認してください。 / Download the HTML file and open it locally. It sends nothing. Review every line because detection can miss sensitive details.
+3. 依頼文をコピーして、利用が認められたAIに貼り付けます。送信先には文面が渡ります。出力は原文と照合し、判断は人が行います。 / Paste the reviewed prompt into an approved AI service. Submitting shares it with that service. Verify results against the source and make decisions yourself.
+
+[任せてはいけないこと / Limits](IMPOSSIBLE.md) · [公開投稿のひな形 / Feedback template](.github/ISSUE_TEMPLATE/new-skill-or-feedback.md)
+
+特定組織の公式見解を示すものではなく、非公開情報は含みません。 / This material contains no nonpublic information and represents no organization's official position.

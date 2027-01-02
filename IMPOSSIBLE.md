@@ -18,3 +18,4 @@ These are fictional placeholders. Omit source material and organization names wh
 | 他課の決定待ち / Pending decision | 未定の開始日に仮の日付が入り、確定に見える / A guessed date looks final | 「要確認（未確定要素）」に戻し、決定まで集計から外す / Keep it open and exclude it from totals |
 | 週をまたぐ帯 / Tasks spanning weeks | ■の縦の数え間違いでピーク週がずれる / Miscounts shift the peak | 各列を目視か表計算で数え直す / Recount each column visually or in a spreadsheet |
 | 決裁・調達の所要日数が未記載 / Missing lead times | 承認前に次の作業が始まる / Work starts before approval | 庶務・会計などに必要日数を確認し、後続の開始日を見直す / Verify lead times and review dependent start dates |
+| 補足資料へのリンクだけを貼った / Only a link was pasted | 隣のファイルの検証手順がAIに伝わらない / The chat lacks the checks in neighboring files | SKILL.md の依頼文を一つ丸ごと貼り、回答末尾の確認項目を使う / Paste one complete prompt and use its closing checklist |

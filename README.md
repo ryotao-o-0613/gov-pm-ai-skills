@@ -26,7 +26,15 @@ This repository is the single source of truth. Our goal is 15 core SKILLs from m
 | --- | --- | --- |
 | [01-schedule-scope](skills/01-schedule-scope/SKILL.md) | スケジュール＆スコープの5ステップ整理。責任範囲、他課の決定待ち、作業の順序と繁忙週を確認します。 / Check scope, pending decisions, dependencies and peak weeks in five steps. | PMI日本支部 行政コミュニティ「[５分でプロマネ（４）～スケジュールマネジメント～](https://note.com/pmi_government/n/n503f4d1ae16f)」（行政ツールボックス、2025年4月3日） |
 
-[依頼文と庁内研修の架空例 / Copy a prompt and sample](skills/01-schedule-scope/references/copy-paste-prompt.md) · [出力を確認する / Check the result](skills/01-schedule-scope/references/eval-and-checks.md)
+## 無料版AIに貼り付ける / Paste into a free AI chat
+
+1. [SKILL.md](skills/01-schedule-scope/SKILL.md) を開き、入力禁止項目を確認します。 / Open the manual and check what to remove before pasting.
+2. 日本語か英語の依頼文を一つコピーし、利用が認められたAIに貼り付けます。末尾に公開できるメモを添えて送ります。 / Copy one language block into an approved chat and append shareable notes before sending.
+3. 回答末尾の確認項目を使い、元のメモと照合します。 / Use the closing checklist to verify the answer against your notes.
+
+**この手順は SKILL.md だけで完結します。** 無料版のチャットには隣の `references/` フォルダが自動で渡らないため、必要な手順は依頼文に含めています。 / The prompt includes all required steps. The chat does not automatically receive neighboring files.
+
+任意の補足資料 / Optional resources · [庁内研修の架空例 / Training example](skills/01-schedule-scope/references/copy-paste-prompt.md) · [詳しい検証表 / Detailed checklist](skills/01-schedule-scope/references/eval-and-checks.md)
 
 ## 画面から試す / Try the local tool
 

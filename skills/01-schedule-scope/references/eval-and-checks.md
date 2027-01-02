@@ -5,6 +5,14 @@ AIの表を予定として共有する前に、手元の業務メモと照合し
 
 Compare the draft with your notes before sharing. After a correction, recheck dependent tasks and weekly totals.
 
+## 依頼文だけで試す / Test the prompt on its own
+
+- [ ] 新しいチャットで [SKILL.md](../SKILL.md) の依頼文を一つだけ送り、添付やリンクを求めず業務の概要を尋ねることを確認した。
+- [ ] 架空のメモを追加し、資料の添付なしで5ステップと人向けの確認項目が出た。未定の点を聞かれたら「未定のまま進めて」と答えた。
+- [ ] 回答には、入力していない記入例の日付・役割・作業が混ざっていない。
+
+In a fresh chat, send just one prompt. Expect a request for an overview. Supply fictional notes, leaving unknowns open. Check for all five steps and the human checklist without attachments or facts borrowed from examples.
+
 ## 送信前と追加質問 / Safety and questions
 
 - [ ] [入力禁止項目](../SKILL.md)を手元で削除・置換した。追加回答も確認した。

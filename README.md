@@ -20,10 +20,18 @@ We develop repeatable ways to delegate work safely and verify results in critica
 
 This repository is the single source of truth. Our goal is 15 core SKILLs from maintainers and over 35 specialized SKILLs co-created through issues and PRs, in Japanese and English, for teams worldwide with limited budgets or staff.
 
-## 試す / Try it
+## 公開Skill一覧 / Published skills
+
+| Skill | できること / What it does | 出典 / Source |
+| --- | --- | --- |
+| [01-schedule-scope-5steps](skills/01-schedule-scope-5steps/SKILL.md) | スケジュール＆スコープの5ステップ整理。責任範囲、他課の決定待ち、作業の順序と繁忙週を確認します。 / Check scope, pending decisions, dependencies and peak weeks in five steps. | PMI日本支部 行政コミュニティ「[５分でプロマネ（４）～スケジュールマネジメント～](https://note.com/pmi_government/n/n503f4d1ae16f)」（行政ツールボックス、2025年4月3日） |
+
+[依頼文と庁内研修の架空例 / Copy a prompt and sample](skills/01-schedule-scope-5steps/references/copy-paste-prompt.md) · [出力を確認する / Check the result](skills/01-schedule-scope-5steps/references/eval-and-checks.md)
+
+## 画面から試す / Try the local tool
 
 1. 組織の利用規程を確認し、公開可能な架空のメモを用意します。 / Check local policy and prepare fictional notes suitable for publication.
-2. [app/index.html](app/index.html) を保存し、ブラウザで開きます。入力は送信されません。検出漏れがあるため必ず目視確認してください。 / Download the HTML file and open it locally. It sends nothing. Review every line because detection can miss sensitive details.
+2. [app/index.html](app/index.html) を保存し、ブラウザで開きます。テンプレートを選び、メモだけを入力します。入力は送信されません。検出漏れがあるため必ず目視確認してください。 / Download the HTML file and open it locally. Choose a template and paste only the notes. It sends nothing. Review every line because detection can miss sensitive details.
 3. 依頼文をコピーして、利用が認められたAIに貼り付けます。送信先には文面が渡ります。出力は原文と照合し、判断は人が行います。 / Paste the reviewed prompt into an approved AI service. Submitting shares it with that service. Verify results against the source and make decisions yourself.
 
 [任せてはいけないこと / Limits](IMPOSSIBLE.md) · [公開投稿のひな形 / Feedback template](.github/ISSUE_TEMPLATE/new-skill-or-feedback.md)

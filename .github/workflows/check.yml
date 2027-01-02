@@ -1,0 +1,29 @@
+name: Public content check
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Warn without printing matched text
+        shell: bash
+        run: |
+          warn() {
+            if git grep -I -q -E -i -e "$1" -- .; then
+              echo "::warning::$2 の候補があります。公開内容を確認してください。"
+            elif [ "$?" -ne 1 ]; then
+              exit 1
+            fi
+          }
+          warn '[[:alnum:]_.+-]+@[[:alnum:].-]+\.[[:alpha:]]{2,}' 'メール'
+          warn '(^|[^0-9])(0|\+81[ -]?)[1-9][0-9]{0,3}[ -]?[0-9]{1,4}[ -]?[0-9]{4}([^0-9]|$)' '電話番号'
+          warn 'gh[pousr]_[[:alnum:]]{20,}|github_pat_[[:alnum:]_]{20,}|sk-[[:alnum:]_-]{20,}|AKIA[A-Z0-9]{16}|-----BEGIN ([A-Z0-9]+ )?PRIVATE KEY-----|(password|api[_-]?key|secret|token)[[:space:]]*[:=][[:space:]]*[^[:space:]]{8,}' '秘密情報'
+      - name: Require public documents
+        run: |
+          for file in README.md IMPOSSIBLE.md; do
+            test -f "$file" || { echo "::error::Missing $file"; exit 1; }
+          done

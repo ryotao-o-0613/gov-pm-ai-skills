@@ -24,9 +24,9 @@ This repository is the single source of truth. Our goal is 15 core SKILLs from m
 
 | Skill | できること / What it does | 出典 / Source |
 | --- | --- | --- |
-| [01-schedule-scope-5steps](skills/01-schedule-scope-5steps/SKILL.md) | スケジュール＆スコープの5ステップ整理。責任範囲、他課の決定待ち、作業の順序と繁忙週を確認します。 / Check scope, pending decisions, dependencies and peak weeks in five steps. | PMI日本支部 行政コミュニティ「[５分でプロマネ（４）～スケジュールマネジメント～](https://note.com/pmi_government/n/n503f4d1ae16f)」（行政ツールボックス、2025年4月3日） |
+| [01-schedule-scope](skills/01-schedule-scope/SKILL.md) | スケジュール＆スコープの5ステップ整理。責任範囲、他課の決定待ち、作業の順序と繁忙週を確認します。 / Check scope, pending decisions, dependencies and peak weeks in five steps. | PMI日本支部 行政コミュニティ「[５分でプロマネ（４）～スケジュールマネジメント～](https://note.com/pmi_government/n/n503f4d1ae16f)」（行政ツールボックス、2025年4月3日） |
 
-[依頼文と庁内研修の架空例 / Copy a prompt and sample](skills/01-schedule-scope-5steps/references/copy-paste-prompt.md) · [出力を確認する / Check the result](skills/01-schedule-scope-5steps/references/eval-and-checks.md)
+[依頼文と庁内研修の架空例 / Copy a prompt and sample](skills/01-schedule-scope/references/copy-paste-prompt.md) · [出力を確認する / Check the result](skills/01-schedule-scope/references/eval-and-checks.md)
 
 ## 画面から試す / Try the local tool
 
